@@ -11,6 +11,3 @@ This page will give you a quick start on how to use this tool
 **Usage**: `python loip.py <interface>`
 
 **Example**: `python loip.py wlan0`
-
-**Images**
-![Kemosabe Framework main screen](https://plus.google.com/u/0/photos/116869837323320466269/album/6430074737845872625/6430074736450683730?authkey=CNCS-OW88OrHmwE)
